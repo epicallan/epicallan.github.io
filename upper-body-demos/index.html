@@ -516,46 +516,49 @@ const SUFFIX = {3:"@C",4:"@Sat",5:"@Sun",6:"@Home",7:"@Light"};
    - set `beat` to next time's target: if every prescribed rep was hit, add the smallest
      jump (barbell +2.5kg upper / +5kg legs, DB next pair up, cable next pin); otherwise
      keep the weight and add a rep or a set
+   - ASSISTED lifts (assisted pull-up, assisted dips; Allan, 11-20): log the ASSIST weight. Reps
+     short → keep the same assist, add a rep or a set (never add more assist). Only once every
+     prescribed rep is clean → cut the assist one pin.
    - move `next` / `nextDate` to the following letter in the A → B → C rotation
    Keys must match the exercise `name` in EX exactly. `from` notes when the number came
    from a different variation (e.g. pre-09-28 5-day split). */
 const TO_BEAT = {
-  updated:"2026-11-16",
-  next:"C", nextDate:"Wed 11-18",  // Mon 11-16: Day A done instead of C (legs still sore from Saturday; Allan), so C moves to Wed, then B Fri. Earlier: Fri 11-13 gym skipped for a morning errand (Allan, 11-12); Day B exercises split across the weekend sessions (Sat 11-14 / Sun 11-15), weekday rotation continues with C
+  updated:"2026-11-25",
+  next:"C", nextDate:"Fri 11-27",  // Thu 11-26: swam instead of Day C (Allan); C moves to Fri 11-27, then B Mon 11-30. Wed 11-25: no gym (swim day; pool booked, home set instead); Allan moves Day C to Thu 11-26 (Allan, 11-25). Tue 11-24: Day A done (Allan); then B Fri 11-27. Earlier: Mon 11-23: no gym (home exercises); Allan moves gym to Tue 11-24 as Day A, since legs were trained heavy on Sat 11-21; then C Wed 11-25, B Fri 11-27. Earlier: Fri 11-20: Day B done (Allan). Earlier: Fri 11-20: Day B done (Allan). Earlier: Wed 11-18: Day C done (Allan). Earlier: Mon 11-16: Day A done instead of C (legs still sore from Saturday; Allan), so C moves to Wed, then B Fri. Earlier: Fri 11-13 gym skipped for a morning errand (Allan, 11-12); Day B exercises split across the weekend sessions (Sat 11-14 / Sun 11-15), weekday rotation continues with C
   lifts:{
-    // Day A — 11-16 Push (Monday, swapped in for Day C: sore legs)
-    "Barbell Bench Press":            {last:"55kg · 4/4/4/5 (minor assist on the 5th rep of the last set; jumped past the planned 52.5kg)", date:"11-16", beat:"55kg · 4×5 unassisted"},
-    "Incline DB Press":               {last:"17.5kg/arm · 7/7/8 (left arm felt slightly stronger than right)", date:"11-16", beat:"17.5kg/arm · 3×8, building toward 3×10"},
-    "Seated DB Shoulder Press":       {last:"15kg/arm · 6/5/5", date:"11-16", beat:"15kg/arm · 3×6, then 3×7"},
+    // Day A — 11-24 Push (Tuesday, moved from Mon 11-23)
+    "Barbell Bench Press":            {last:"55kg · 4/4/4/5 (struggled on the 5th rep; same as 11-16, slept late)", date:"11-24", beat:"55kg · 4×5 unassisted"},
+    "Incline DB Press":               {last:"17.5kg/arm · 3×7", date:"11-24", beat:"17.5kg/arm · 3×8, building toward 3×10"},
+    "Seated DB Shoulder Press":       {last:"15kg/arm · 5/5/6", date:"11-24", beat:"15kg/arm · 3×6, then 3×7"},
     "Lateral Raise":                  {last:"5kg/arm · 1×12 (one set only; the hour ran out). Last full: 3×12 on 11-11", date:"11-16", beat:"5kg/arm · 3×13, building to 3×15 (or the next pair up if the gym has one)"},
     "Triceps Pushdown":               {last:"12.5kg · 12/12/13 (same machine, corrected form, failure on last rep: new form baseline)", date:"10-24", beat:"12.5kg · 3×13 clean, then the next pin"},
     "Assisted Dips (or Overhead Extension)": null, // NOTE 10-17: no assisted-dip machine at the Uganda gym; skipped on 10-17. Last numbers were 55kg assist · 3×6 (10-09). Use Overhead Extension here until back home.
-    // Day B — 10-30 Pull (Friday)
-    "Assisted Pull-up (or Lat Pulldown)": {last:"Lat pulldown 45kg · 10/10/9 (form slipping on the last reps)", date:"10-30", beat:"From Fri 11-20: assisted pull-up 4×8 (the Kigali gym has the machine). Pick the assist that gives 8 clean reps on set 1; that sets the baseline. Traveling (Dubai, Kampala) with no machine: lat pulldown 45kg · 3×10"}, // NOTE 10-15: not available at the current gym; DB row is the heavy pull here,
-    "Seated Cable Row":               {last:"35kg · 11/9/9 (partial form on the last 2 reps)", date:"10-30", beat:"35kg · 3×10 clean, then back to 40kg · 3×8"},
-    "DB Row":                         {last:"Single-arm DB row 10kg · 3×10 (done Sunday 11-08, folding in Day B)", date:"11-08", beat:"Single-arm 12.5kg · 3×8"},
+    // Day B — 11-20 Pull (Friday; first assisted pull-up session at the Kigali gym)
+    "Assisted Pull-up (or Lat Pulldown)": {last:"Assisted pull-up, 45kg assist · 7/6/6, 3 sets; slept badly", date:"11-20", beat:"45kg assist · 4 sets, aim 7/7/6/6, building to 4×8 (Allan's call 11-20: 45kg is the starting point, no more assist); once 4×8 is clean, cut the assist one pin. Traveling with no machine: lat pulldown 45kg · 3×10"}, // NOTE 10-15: not available at the current gym; DB row is the heavy pull here,
+    "Seated Cable Row": {last:"40kg · 3×9 (struggled on the last set)", date:"11-20", beat:"40kg · 3×10"},
+    "DB Row": {last:"15kg · 2×10 (after a 10kg 1×15 warm-up set)", date:"11-20", beat:"17.5kg · 3×8 (Allan's call 11-20)"},
     "Face Pull (or Rear-delt Fly)":   {last:"Bent-over rear-delt fly · 12/10/13 (weight not reported; 2kg on 10-25)", date:"10-30", beat:"Same weight · 3×12, then the next pair up"},
     "Barbell Curl":                   {last:"25kg · 2×8", date:"10-05", beat:"25kg · 3×8"},
-    "Incline DB Curl (or Hammer Curl)": {last:"8kg/arm · 11/10/9", date:"10-25", beat:"8kg/arm · 3×11, then 10kg/arm"},
-    // Day C — 11-09 Legs-arms-shoulders (Monday; lateral raise, curl, pushdown not done, numbers from earlier)
-    "Barbell Back Squat":             {last:"30kg · 7/7/9 (Sat 11-14: 35kg 5/6/9)", date:"11-09", beat:"40kg · 3×5 (Allan's call 11-15, after 35kg 5/6/9 on Saturday)"},
-    "Romanian Deadlift":              {last:"70kg · 5/5/6", date:"11-09", beat:"75kg · 3×5"},
-    "Arnold Press":                   {last:"12.5kg/arm · 8/8/7; weaker left arm added 2×4 at 7.5kg", date:"11-09", beat:"12.5kg/arm · 3×8, then 3×9"},
+    "Incline DB Curl (or Hammer Curl)": {last:"Hammer curl 15kg/arm · 8/7/6", date:"11-20", beat:"Hammer curl 15kg/arm · 3×8, building to 3×12"},
+    // Day C — 11-18 Legs-arms-shoulders (Wednesday; lateral raise and pushdown not done, numbers from earlier)
+    "Barbell Back Squat":             {last:"40kg · 6/6, 1-2 in reserve (only 2 sets: misread the start time)", date:"11-18", beat:"40kg · 3×7 (Allan's call 11-18)"},
+    "Romanian Deadlift":              {last:"80kg · 3×5 (form gave out on one rep only)", date:"11-18", beat:"80kg · 3×6 (Allan's call 11-18)"},
+    "Arnold Press":                   {last:"12.5kg/arm · 3×8 (left arm slightly weaker)", date:"11-18", beat:"12.5kg/arm · 3×9"},
     "DB Lateral Raise":               {last:"6kg/arm · 10/9/10 (form failure at 10)", date:"11-02", beat:"6kg/arm · 3×10 clean, then build toward 3×15"},
-    "DB Preacher Curl":               {last:"not started (replaces the Day C barbell curl from 11-18; last barbell curl 25kg · 3×9 on 10-26)", date:"—", beat:"First session sets the baseline: a weight the left arm can do for 10 clean reps, 3 sets each arm"},
+    "DB Preacher Curl":               {last:"10kg · 6/5 (2 sets; left arm weaker, struggled on the last reps) + 8 extra left-arm reps at 5kg", date:"11-18", beat:"10kg · 3×6 each arm, left arm first"},
     "Rope Pushdown":                  {last:"35kg · 3×10",      date:"09-21", beat:"35kg · 3×12"},
     // Saturday volume (extra, added 10-28) — Sat 10-31
-    "Barbell Bench Press@Sat":        {last:"50kg · 5/6/6 (sore triceps from Friday's home sets)", date:"11-14", beat:"50kg · 3×6, then build to 3×8"},
-    "Barbell Back Squat@Sat":         {last:"35kg · 5/6/9", date:"11-14", beat:"35kg · 3×8 (volume day, about 85% of Monday's 40kg)"},
-    "Conventional Deadlift@Sat":      {last:"70kg · 3×9 (well past the prescribed 3×5)", date:"11-14", beat:"75kg · 3×5"},
+    "Barbell Bench Press@Sat":        {last:"50kg · 5/6/6 (6th rep failed on set 1; set 3 a struggle)", date:"11-21", beat:"50kg · 3×6, then build to 3×8"},
+    "Barbell Back Squat@Sat":         {last:"40kg · 3×7", date:"11-21", beat:"40kg · 3×8"},
+    "Conventional Deadlift@Sat":      {last:"75kg · 7/7/8 (partial form failure on the 8th rep)", date:"11-21", beat:"80kg · 3×5"},
     // Sunday optional light pull (extra, added 10-28) — Sun 11-08
     "Lat Pulldown@Sun":               {last:"45kg · 3×6, wide grip", date:"11-15", beat:"45kg · 3×7, building to 3×10"},
     "Seated Cable Row@Sun":           {last:"40kg · 3×8", date:"11-15", beat:"40kg · 3×9, building to 3×10"},
     "Incline DB Curl@Sun":            {last:"10kg/arm · 3×6; left arm added 3×4 at 7.5kg (pre-fatigued: curls in the warm-up)", date:"11-15", beat:"10kg/arm · 3×7, no curls in the warm-up"},
     // Home DBs (work breaks; calibrating from 11-11, weights to be logged as dumbbell totals incl. the bar)
-    "One-arm DB Curl@Home":             {last:"14kg · 6, 5", date:"11-13", beat:"14kg · 2×7, then build to 2×8+ before the next step up"},
-    "Hammer Curl@Home":                 {last:"13kg (~1kg bar + 12kg plates) · 1×8, 1×10, plus 5 extra reps on the left arm", date:"11-11", beat:"16kg (1.5kg added each end) · 8+ clean reps (L 2 · R 1); 13kg left 4+ reps in the tank, so it was too light"},
-    "One-arm Overhead Triceps Extension@Home": {last:"7kg · 10/10/8", date:"11-13", beat:"7kg · 3×10, then build to 12 before the next step up"},
+    "One-arm DB Curl@Home":             {last:"14kg · right 9, left 7 (after 13kg 1×11 with 1-2 in reserve)", date:"11-16", beat:"14kg · left 8, right matches the left's reps; left gets an extra set, building to 2×12"},
+    "Hammer Curl@Home":                 {last:"16kg · 2×5 each arm, left first (left still slightly weaker)", date:"11-18", beat:"16kg · 2×6, left arm leads, building to 8+"},
+    "One-arm Overhead Triceps Extension@Home": {last:"7kg · 2×9 (2-3 in reserve) + 1×11 (arm split not stated)", date:"11-17", beat:"7kg · 3×11, then build to 12 before the next step up"},
     "One-arm DB Shoulder Press@Home":   {last:"13kg · left arm ×8 (standing)", date:"11-13", beat:"13kg · L 2 · R 1 × 10, then build to 12 before the next step up"},
     // Home Break 2 (light): targets, not max effort. Progress only by adding reps toward the top of the range,
     // then the next step up, always stopping with 5+ reps left. Loads are dumbbell totals incl. the ~1kg bar (Allan, 11-11).
