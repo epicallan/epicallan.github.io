@@ -523,8 +523,8 @@ const SUFFIX = {3:"@C",4:"@Sat",5:"@Sun",6:"@Home",7:"@Light"};
    Keys must match the exercise `name` in EX exactly. `from` notes when the number came
    from a different variation (e.g. pre-09-28 5-day split). */
 const TO_BEAT = {
-  updated:"2026-11-25",
-  next:"C", nextDate:"Fri 11-27",  // Thu 11-26: swam instead of Day C (Allan); C moves to Fri 11-27, then B Mon 11-30. Wed 11-25: no gym (swim day; pool booked, home set instead); Allan moves Day C to Thu 11-26 (Allan, 11-25). Tue 11-24: Day A done (Allan); then B Fri 11-27. Earlier: Mon 11-23: no gym (home exercises); Allan moves gym to Tue 11-24 as Day A, since legs were trained heavy on Sat 11-21; then C Wed 11-25, B Fri 11-27. Earlier: Fri 11-20: Day B done (Allan). Earlier: Fri 11-20: Day B done (Allan). Earlier: Wed 11-18: Day C done (Allan). Earlier: Mon 11-16: Day A done instead of C (legs still sore from Saturday; Allan), so C moves to Wed, then B Fri. Earlier: Fri 11-13 gym skipped for a morning errand (Allan, 11-12); Day B exercises split across the weekend sessions (Sat 11-14 / Sun 11-15), weekday rotation continues with C
+  updated:"2026-11-27",
+  next:"B", nextDate:"Mon 11-30",  // Fri 11-27: Day C done (Allan); B next (last done 11-20), Mon 11-30. Thu 11-26: swam instead of Day C (Allan); C moves to Fri 11-27, then B Mon 11-30. Wed 11-25: no gym (swim day; pool booked, home set instead); Allan moves Day C to Thu 11-26 (Allan, 11-25). Tue 11-24: Day A done (Allan); then B Fri 11-27. Earlier: Mon 11-23: no gym (home exercises); Allan moves gym to Tue 11-24 as Day A, since legs were trained heavy on Sat 11-21; then C Wed 11-25, B Fri 11-27. Earlier: Fri 11-20: Day B done (Allan). Earlier: Fri 11-20: Day B done (Allan). Earlier: Wed 11-18: Day C done (Allan). Earlier: Mon 11-16: Day A done instead of C (legs still sore from Saturday; Allan), so C moves to Wed, then B Fri. Earlier: Fri 11-13 gym skipped for a morning errand (Allan, 11-12); Day B exercises split across the weekend sessions (Sat 11-14 / Sun 11-15), weekday rotation continues with C
   lifts:{
     // Day A — 11-24 Push (Tuesday, moved from Mon 11-23)
     "Barbell Bench Press":            {last:"55kg · 4/4/4/5 (struggled on the 5th rep; same as 11-16, slept late)", date:"11-24", beat:"55kg · 4×5 unassisted"},
@@ -541,11 +541,11 @@ const TO_BEAT = {
     "Barbell Curl":                   {last:"25kg · 2×8", date:"10-05", beat:"25kg · 3×8"},
     "Incline DB Curl (or Hammer Curl)": {last:"Hammer curl 15kg/arm · 8/7/6", date:"11-20", beat:"Hammer curl 15kg/arm · 3×8, building to 3×12"},
     // Day C — 11-18 Legs-arms-shoulders (Wednesday; lateral raise and pushdown not done, numbers from earlier)
-    "Barbell Back Squat":             {last:"40kg · 6/6, 1-2 in reserve (only 2 sets: misread the start time)", date:"11-18", beat:"40kg · 3×7 (Allan's call 11-18)"},
-    "Romanian Deadlift":              {last:"80kg · 3×5 (form gave out on one rep only)", date:"11-18", beat:"80kg · 3×6 (Allan's call 11-18)"},
+    "Barbell Back Squat":             {last:"50kg · 3×5 (up from 40kg; short sleep, slower session)", date:"11-27", beat:"50kg · 3×6"},
+    "Romanian Deadlift":              {last:"75kg · 6/5/5", date:"11-27", beat:"80kg · 3×5"},
     "Arnold Press":                   {last:"12.5kg/arm · 3×8 (left arm slightly weaker)", date:"11-18", beat:"12.5kg/arm · 3×9"},
     "DB Lateral Raise":               {last:"6kg/arm · 10/9/10 (form failure at 10)", date:"11-02", beat:"6kg/arm · 3×10 clean, then build toward 3×15"},
-    "DB Preacher Curl":               {last:"10kg · 6/5 (2 sets; left arm weaker, struggled on the last reps) + 8 extra left-arm reps at 5kg", date:"11-18", beat:"10kg · 3×6 each arm, left arm first"},
+    "DB Preacher Curl":               {last:"10kg · 3×6 each arm (left weaker) + extra left-arm 7.5kg 5/10", date:"11-27", beat:"10kg · 3×7 each arm, left arm first"},
     "Rope Pushdown":                  {last:"35kg · 3×10",      date:"09-21", beat:"35kg · 3×12"},
     // Saturday volume (extra, added 10-28) — Sat 10-31
     "Barbell Bench Press@Sat":        {last:"50kg · 5/6/6 (6th rep failed on set 1; set 3 a struggle)", date:"11-21", beat:"50kg · 3×6, then build to 3×8"},
