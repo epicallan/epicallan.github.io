@@ -528,7 +528,7 @@ const EX = [
    a:{sh:30,el:85}, b:{sh:30,el:100},
    cues:["Forearm resting on your thigh, wrist past the knee","Only the wrist moves; let it roll down, curl up","Left first, right matches"]},
  // DAY D ARMS & SHOULDERS (Fri, added 2026-12-14; isolation-first, no dips: they moved to Monday)
- {day:8,name:"Lateral Raise",sets:"3 × 15–20",rest:"2 min between sets · done first, warm-up and volume (6kg once 20 reps)",muscle:"Side delts",view:"front",equip:"dumbbell",
+ {day:8,name:"Lateral Raise",sets:"3 × 15–20",rest:"2 min between sets · done first, warm-up and volume (6kg + drop set to 4kg, from 12-15)",muscle:"Side delts",view:"front",equip:"dumbbell",
    a:{sh:6,el:8}, b:{sh:86,el:88},
    cues:["Lead with the elbows, soft bend in the arm","Raise to shoulder height — no higher","Slow down on the way back, no swinging"]},
  {day:8,name:"DB Preacher Curl",sets:"3 × 10 each arm",rest:"2 min between sets · 3 min, then next exercise",muscle:"Biceps (short head)",view:"front",equip:"dumbbell",
@@ -573,14 +573,14 @@ const SUFFIX = {3:"@C",4:"@Sat",5:"@Sun",6:"@Home",7:"@Light",8:"@D"};
    Keys must match the exercise `name` in EX exactly. `from` notes when the number came
    from a different variation (e.g. pre-09-28 5-day split). */
 const TO_BEAT = {
-  updated:"2026-12-14",
-  next:"C", nextDate:"Tue 12-15",  // From 12-15 the days are PINNED to weekdays (Allan, 12-14): Mon A Push · Tue C Legs (full-body) · Thu B Pull · Fri D Arms & Shoulders · Sat heavy extra; swims Wed + Sun (+ optional Sat after gym). A missed day is skipped; its main lift carries to the next time that day comes round. Earlier: Mon 12-14: Day A done after the 2-week vacation (Allan); B next, Wed 12-16. Vacation 11-28 to 12-10 (Allan, logged 12-14): Sat 11-28 extra; A 12-01, B 12-02, C 12-03, extra delts/biceps 12-04, A 12-07, C 12-09 (partial, smith machines busy), B 12-10. Smith-machine bar weight uncertain on bench/squat/RDL. Earlier: Fri 11-27: Day C done (Allan); B next (last done 11-20), Mon 11-30. Thu 11-26: swam instead of Day C (Allan); C moves to Fri 11-27, then B Mon 11-30. Wed 11-25: no gym (swim day; pool booked, home set instead); Allan moves Day C to Thu 11-26 (Allan, 11-25). Tue 11-24: Day A done (Allan); then B Fri 11-27. Earlier: Mon 11-23: no gym (home exercises); Allan moves gym to Tue 11-24 as Day A, since legs were trained heavy on Sat 11-21; then C Wed 11-25, B Fri 11-27. Earlier: Fri 11-20: Day B done (Allan). Earlier: Fri 11-20: Day B done (Allan). Earlier: Wed 11-18: Day C done (Allan). Earlier: Mon 11-16: Day A done instead of C (legs still sore from Saturday; Allan), so C moves to Wed, then B Fri. Earlier: Fri 11-13 gym skipped for a morning errand (Allan, 11-12); Day B exercises split across the weekend sessions (Sat 11-14 / Sun 11-15), weekday rotation continues with C
+  updated:"2026-12-15",
+  next:"B", nextDate:"Thu 12-17",  // From 12-15 the days are PINNED to weekdays (Allan, 12-14): Mon A Push · Tue C Legs (full-body) · Thu B Pull · Fri D Arms & Shoulders · Sat heavy extra; swims Wed + Sun (+ optional Sat after gym). A missed day is skipped; its main lift carries to the next time that day comes round. Earlier: Mon 12-14: Day A done after the 2-week vacation (Allan); B next, Wed 12-16. Vacation 11-28 to 12-10 (Allan, logged 12-14): Sat 11-28 extra; A 12-01, B 12-02, C 12-03, extra delts/biceps 12-04, A 12-07, C 12-09 (partial, smith machines busy), B 12-10. Smith-machine bar weight uncertain on bench/squat/RDL. Earlier: Fri 11-27: Day C done (Allan); B next (last done 11-20), Mon 11-30. Thu 11-26: swam instead of Day C (Allan); C moves to Fri 11-27, then B Mon 11-30. Wed 11-25: no gym (swim day; pool booked, home set instead); Allan moves Day C to Thu 11-26 (Allan, 11-25). Tue 11-24: Day A done (Allan); then B Fri 11-27. Earlier: Mon 11-23: no gym (home exercises); Allan moves gym to Tue 11-24 as Day A, since legs were trained heavy on Sat 11-21; then C Wed 11-25, B Fri 11-27. Earlier: Fri 11-20: Day B done (Allan). Earlier: Fri 11-20: Day B done (Allan). Earlier: Wed 11-18: Day C done (Allan). Earlier: Mon 11-16: Day A done instead of C (legs still sore from Saturday; Allan), so C moves to Wed, then B Fri. Earlier: Fri 11-13 gym skipped for a morning errand (Allan, 11-12); Day B exercises split across the weekend sessions (Sat 11-14 / Sun 11-15), weekday rotation continues with C
   lifts:{
     // Day A — 11-24 Push (Tuesday, moved from Mon 11-23)
     "Barbell Bench Press":            {last:"55kg · 5/5/5/5 (4×5 hit; morning, isolation lifts first by design; evening 12-04 was 7/6/6)", date:"12-14", beat:"55kg · 3 sets to rep max (best 7/6/6 on 12-04); graduate (+2.5kg) when one set hits 10"},
     "Incline DB Press":               {last:"18kg/arm · 5/7/7 (12-07: 8/8/7)", date:"12-14", beat:"18kg/arm · 3×8"},
     "Seated DB Shoulder Press":       {last:"16kg/arm · 8/7/6", date:"12-14", beat:"16kg/arm · 3×8"},
-    "Lateral Raise":                  {last:"4kg/arm · 16/14/13", date:"12-14", beat:"4kg/arm · 3×16, building to 20; then 6kg (Allan's rule 12-14)"},
+    "Lateral Raise":                  {last:"4kg/arm · 16/14/13", date:"12-14", beat:"6kg/arm · 3 sets to near failure, each dropping straight to 4kg until no more reps; build to 3×15 at 6kg, then add a 4th set (Allan 12-15)"},
     "Triceps Pushdown":               {last:"12.5kg · 12/12/13 (same machine, corrected form, failure on last rep: new form baseline)", date:"10-24", beat:"12.5kg · 3×13 clean, then the next pin"},
     "Assisted Dips (or Overhead Extension)": {last:"Dips: no number yet (moved to Monday 12-14; overhead extension now lives on Day D)", date:"—", beat:"First dip session sets the baseline: 3 sets, a couple of reps short of failure"}, // NOTE 10-17: no assisted-dip machine at the Uganda gym; skipped on 10-17. Last numbers were 55kg assist · 3×6 (10-09). Use Overhead Extension here until back home.
     // Day B — 11-20 Pull (Friday; first assisted pull-up session at the Kigali gym)
@@ -591,16 +591,16 @@ const TO_BEAT = {
     "Face Pull (or Rear-delt Fly)":   {last:"Rear-delt fly 4kg · 8/9 (12-10: 7/7/7)", date:"12-14", beat:"4kg · 3×9, then 3×10"},
     "Hammer Curl (or Incline DB Curl)": {last:"Incline DB curl 10kg/arm · 8/5 + extra 6kg left-arm reps (12-04: 12kg ×4, 10kg 7/7)", date:"12-10", beat:"10kg/arm · 3×8, left arm first"},
     // Day C — 11-18 Legs-arms-shoulders (Wednesday; lateral raise and pushdown not done, numbers from earlier)
-    "Barbell Back Squat":             {last:"50kg · 6/6 (smith, not fully deep)", date:"12-09", beat:"50kg · 3 sets to rep max, full depth; graduate (+5kg) when one set hits 10"},
-    "Romanian Deadlift":              {last:"80kg · 3×5 (smith machine)", date:"12-03", beat:"80kg · 3 sets to rep max; graduate (+5kg) when one set hits 10"},
+    "Barbell Back Squat":             {last:"50kg · 7/6/7, full depth (last rep of set 3 not deep)", date:"12-15", beat:"50kg · 3 sets to rep max, full depth: beat 7/6/7; graduate (+5kg) when one set hits 10"},
+    "Romanian Deadlift":              {last:"80kg · 7/8/8", date:"12-15", beat:"80kg · 3 sets to rep max: beat 7/8/8; graduate (+5kg) when one set hits 10"},
     "Arnold Press":                   {last:"12.5kg/arm · 3×8 (left arm slightly weaker)", date:"11-18", beat:"12.5kg/arm · 3×9"},
-    "DB Lateral Raise":               {last:"4kg/arm · 14/14/11/12", date:"12-09", beat:"4kg/arm · 4×14"},
-    "DB Preacher Curl":               {last:"10kg · 12/10/9 (left weaker)", date:"12-09", beat:"10kg · 12/11/10, building to 3×12"},
+    "DB Lateral Raise":               {last:"4kg/arm · 16/15/15", date:"12-15", beat:"6kg/arm · 3 sets to near failure, each dropping straight to 4kg until no more reps; build to 3×15 at 6kg, then add a 4th set (Allan 12-15)"},
+    "DB Preacher Curl":               {last:"10kg · 13/12/12", date:"12-15", beat:"10kg · 3×14, building to 3×15, each set dropping straight to 8kg until no more reps; at 3×15 move to 12kg (Allan 12-15)"},
     "Rope Pushdown":                  {last:"35kg · 3×10",      date:"09-21", beat:"35kg · 3×12"},
     "Farmer's Carry@C":               null, // added to Day C 12-14; no number yet
     // Day D — Arms & Shoulders (Friday, from 12-18); baselines from the vacation sessions
-    "Lateral Raise@D":                {last:"4kg/arm · 16/14/13 (Day A, 12-14)", date:"12-14", beat:"4kg/arm · 3×16, building to 20; then 6kg"},
-    "DB Preacher Curl@D":             {last:"10kg · 12/10/9 (left weaker)", date:"12-09", beat:"10kg · 12/11/10, building to 3×12"},
+    "Lateral Raise@D":                {last:"4kg/arm · 16/14/13 (Day A, 12-14)", date:"12-14", beat:"6kg/arm · 3 sets to near failure, each dropping straight to 4kg until no more reps; build to 3×15 at 6kg, then add a 4th set (Allan 12-15)"},
+    "DB Preacher Curl@D":             {last:"10kg · 13/12/12 (Day C, 12-15)", date:"12-15", beat:"10kg · 3×14, building to 3×15, each set dropping straight to 8kg until no more reps; at 3×15 move to 12kg (Allan 12-15)"},
     "Incline DB Curl@D":              {last:"10kg/arm · 8/5 + extra 6kg left-arm reps", date:"12-10", beat:"10kg/arm · 3×8, left arm first"},
     "Overhead Triceps Extension@D":   {last:"8kg · 8/8 (12-09: 8/7/8, left weaker)", date:"12-14", beat:"8kg · 3×9, left arm leads"},
     "Wrist Curl@D":                   {last:"6kg · 12/10", date:"12-14", beat:"6kg · 2×12"},
