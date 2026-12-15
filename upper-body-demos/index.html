@@ -143,7 +143,7 @@
 <div class="wrap">
   <header class="top">
     <h1>Strength Plan — 4 days + Saturday</h1>
-    <p class="sub">Mon A Push · Tue C Legs (full-body) · Thu B Pull · Fri D Arms &amp; Shoulders · Sat heavy (optional swim after) · swim Wed + Sun. Isolation lifts first, then the compounds · <b>1 hour hard cap</b>. Missed a day? Skip it; its main lift carries to the next time that day comes round. Tap a day to filter; drag the slider to change animation speed.</p>
+    <p class="sub">Mon B Pull · Tue A Push · Thu C Legs (full-body) · Fri D Arms &amp; Shoulders · Sat heavy (optional swim after) · swim Wed + Sun. Isolation lifts first, then the compounds · <b>1 hour hard cap</b>. Missed a day? Skip it; its main lift carries to the next time that day comes round. Tap a day to filter; drag the slider to change animation speed.</p>
   </header>
 
   <div class="controls">
@@ -168,21 +168,21 @@
     <details open>
       <summary>Block 3 · from Mon 12-14<span class="tag">current</span></summary>
       <ul>
-        <li><b>Pinned week (agreed 12-14):</b> Mon A Push · Tue C Legs (full-body) · Wed swim · Thu B Pull · Fri D Arms &amp; Shoulders · Sat heavy (optional swim after) · Sun swim. Freestyle has improved, so swim days became gym days.</li>
+        <li><b>Pinned week (changed 12-19, from Mon 12-21):</b> Mon B Pull · Tue A Push · Wed swim · Thu C Legs (full-body) · Fri D Arms &amp; Shoulders · Sat heavy (optional swim after) · Sun swim. Freestyle has improved, so swim days became gym days. Push moved to Tuesday so bench rests 3 and 4 days between sessions; <b>Saturday now runs at full working weight</b>.</li>
         <li><b>Isolation lifts first</b> (lateral raise, curls) as warm-up and volume, then the compounds. Every session inside the <b>1-hour cap</b>.</li>
         <li><b>Rep-max ladder for bench, squat and RDL:</b> same weight, 3 sets to rep max. One set of 10 → graduate (bench +2.5kg, squat and RDL +5kg). Starting at bench 55kg, squat 50kg, RDL 80kg.</li>
         <li><b>Pull-ups, no assistance:</b> 3×5, where each rep is 1–3 partial or full pull-ups.</li>
-        <li><b>Arm growth:</b> curls on Tue, Thu and Fri; triceps on Mon (dips) and Fri (overhead extension). Dips sit on Monday so Friday doesn't tire the triceps before Saturday's bench.</li>
+        <li><b>Arm growth:</b> curls on Mon, Thu and Fri; triceps on Tue (dips) and Fri (overhead extension). Dips sit on Tuesday so Friday doesn't tire the triceps before Saturday's bench.</li>
         <li>Missed day? Skip it; its main lift carries to the next time that day comes round. Weekly targets: gym 5 sessions / 275 min, swim 2 sessions / 120 min.</li>
       </ul>
       <div class="tw"><table>
         <tr><th>Day</th><th>Warm-up / volume</th><th>Main lift</th><th>Extra 1</th><th>Extra 2</th><th>Extra 3</th></tr>
-        <tr><td>A Push (Mon)</td><td>Lateral raise 3×15–20</td><td>Bench 3 × rep max (→10)</td><td>Incline DB press 3×8</td><td>Seated DB shoulder press 3×8</td><td>Dips 3 sets, a couple of reps short of failure</td></tr>
-        <tr><td>C Legs, full-body (Tue)</td><td>Lateral raise 3×15 · DB preacher curl 3×10 each arm</td><td>Back squat 3 × rep max (→10), full depth</td><td>RDL 3 × rep max (→10)</td><td>Farmer's carry 3 × 30–40 m</td><td>—</td></tr>
+        <tr><td>A Push (Tue)</td><td>Lateral raise 3×15–20</td><td>Bench 3 × rep max (→10)</td><td>Incline DB press 3×8</td><td>Seated DB shoulder press 3×8</td><td>Dips 3 sets, a couple of reps short of failure</td></tr>
+        <tr><td>C Legs, full-body (Thu)</td><td>Lateral raise 3×15 · DB preacher curl 3×10 each arm</td><td>Back squat 3 × rep max (→10), full depth</td><td>RDL 3 × rep max (→10)</td><td>Farmer's carry 3 × 30–40 m</td><td>—</td></tr>
         <tr><td>Swim (Wed)</td><td colspan="5">Freestyle, inside the hour</td></tr>
-        <tr><td>B Pull (Thu)</td><td>Rear-delt fly 3×15</td><td>Pull-ups 3×5 (each rep 1–3 partial or full)</td><td>Lat pulldown 3×10</td><td>Seated cable row 3×10 · DB row 3×8</td><td>Hammer curl 3×10</td></tr>
+        <tr><td>B Pull (Mon)</td><td>Rear-delt fly 3×15</td><td>Pull-ups 3×5 (each rep 1–3 partial or full)</td><td>Lat pulldown 3×10</td><td>Seated cable row 3×10 · DB row 3×8</td><td>Hammer curl 3×10</td></tr>
         <tr><td>D Arms &amp; Shoulders (Fri)</td><td>Lateral raise 3×15–20</td><td>DB preacher curl 3×10 each arm</td><td>Incline DB curl 3×10</td><td>Overhead triceps extension 3×10</td><td>Wrist curl 2×12–15</td></tr>
-        <tr><td>Sat heavy</td><td>—</td><td>Bench 3×8 (below the Monday weight)</td><td>Back squat 3×8</td><td>Conventional deadlift 3×5</td><td>Optional swim after</td></tr>
+        <tr><td>Sat heavy</td><td>—</td><td>Bench 3 × rep max (→10), same weight as Tuesday</td><td>Back squat 3 × rep max (→10)</td><td>Deadlift 3×5</td><td>Optional swim after</td></tr>
         <tr><td>Swim (Sun)</td><td colspan="5">Longer swim with the kids</td></tr>
       </table></div>
       <ul>
@@ -431,9 +431,9 @@ const EX = [
  {day:1,name:"Triceps Pushdown",sets:"3 × 12",rest:"superset ↓ no rest, go straight into the next one",muscle:"Triceps",view:"front",equip:"cable-high",
    a:{sh:12,el:82}, b:{sh:12,el:6},
    cues:["Elbows locked at your sides","Full extension, brief squeeze","Higher reps — chase the pump here"]},
- {day:1,name:"Assisted Dips (or Overhead Extension)",sets:"3 × 10",rest:"2 min after each pair · then done",muscle:"Lower chest · triceps",view:"side",equip:"bars",twoArm:false,
-   a:{sh:184,el:184,tl:8,bob:0,hip:2,kn:2}, b:{sh:150,el:150,tl:14,bob:20,hip:2,kn:2},
-   cues:["Slight forward lean for chest emphasis","Lower until upper arms are parallel","Lock out at the top; sub close-grip push-ups if needed"]},
+ {day:1,name:"Overhead Triceps Extension",sets:"2–3 × 10",rest:"extra, last, if time allows (moved from Day D, 12-22)",muscle:"Triceps (long head)",view:"side",equip:"dumbbell",twoArm:false,oneHand:true,search:"One Arm Overhead Dumbbell Triceps Extension",
+   a:{sh:165,el:20,tl:0}, b:{sh:170,el:172,tl:0},
+   cues:["Upper arm stays pointing at the ceiling","Lower behind your head for the stretch, then extend","Light weight, slow reps; ribs down"]},
 
  // DAY B PULL (Wed)
  {day:2,name:"Pull-up (clusters)",sets:"3 × 5 (each rep = 1–3 partial or full pull-ups)",rest:"2 min between sets · 3 min, then next exercise",muscle:"Lats · biceps · mid-back",view:"front",equip:"pullbar",
@@ -473,15 +473,15 @@ const EX = [
    cues:["Heavy dumbbells at your sides, shoulders back and down","Walk tall with short, quick steps, ribs down","Squeeze the handles hard; stop when grip or posture fails"]},
 
  // SATURDAY VOLUME (extra, no letter; added 10-28)
- {day:4,name:"Barbell Bench Press",sets:"3 × 8",rest:"2 min between sets · 3 min, then next exercise",muscle:"Chest · triceps · front delt",view:"side",equip:"barbell",bench:true,recline:90,twoArm:false,search:"Barbell Bench Press",
+ {day:4,name:"Barbell Bench Press",sets:"3 × rep max (→10)",rest:"2 min between sets · 3 min, then next exercise",muscle:"Chest · triceps · front delt",view:"side",equip:"barbell",bench:true,recline:90,twoArm:false,search:"Barbell Bench Press",
    a:{sh:172,el:18,hip:90,kn:0,tl:0}, b:{sh:180,el:180,hip:90,kn:0,tl:0},
-   cues:["Volume day: stay below the Day A weight","Same setup: shoulder blades back and down","Clean 3×8 → +2.5kg next Saturday"]},
- {day:4,name:"Barbell Back Squat",sets:"3 × 8",rest:"2 min between sets · 3 min, then next exercise",muscle:"Quads · glutes",view:"side",equip:"barbell",twoArm:false,squatBar:true,search:"Barbell Back Squat",
+   cues:["Heavy day: same weight as Day A, spotter on the last set","Same setup: shoulder blades back and down","One set of 10 → +2.5kg"]},
+ {day:4,name:"Barbell Back Squat",sets:"3 × rep max (→10)",rest:"2 min between sets · 3 min, then next exercise",muscle:"Quads · glutes",view:"side",equip:"barbell",twoArm:false,squatBar:true,search:"Barbell Back Squat",
    a:{sh:150,el:150,tl:6,hip:2,kn:2,bob:0}, b:{sh:150,el:150,tl:34,hip:-42,kn:28,bob:16},
-   cues:["The coached form from 10-26","Stay below the Day C load","Climb slowly, form first"]},
+   cues:["The coached form from 10-26","Same weight as Day C, full depth","Climb slowly, form first"]},
  {day:4,name:"Conventional Deadlift",sets:"3 × 5",rest:"2 min between sets · then done",muscle:"Back · glutes · hamstrings · grip",view:"side",equip:"barbell",twoArm:false,search:"Conventional Deadlift form",
    a:{sh:2,el:2,tl:5,hip:0,kn:0,bob:0}, b:{sh:2,el:2,tl:50,hip:-22,kn:26,bob:12},
-   cues:["Swapped in for the RDL on 11-01 (coached form)","Bar over mid-foot, flat back, push the floor away","Each rep starts from the floor; hold 70kg until 3×5 is clean"]},
+   cues:["Swapped in for the RDL on 11-01 (coached form)","Bar over mid-foot, flat back, push the floor away","Each rep starts from the floor; clean 3×5 → +5kg"]},
 
  // SUNDAY OPTIONAL (extra, light pull and arms; no bench, squat or deadlift)
  {day:5,name:"Lat Pulldown",sets:"3 × 10",rest:"2 min between sets · 3 min, then next exercise",muscle:"Lats · biceps",view:"front",equip:"pullbar",
@@ -528,31 +528,31 @@ const EX = [
    a:{sh:30,el:85}, b:{sh:30,el:100},
    cues:["Forearm resting on your thigh, wrist past the knee","Only the wrist moves; let it roll down, curl up","Left first, right matches"]},
  // DAY D ARMS & SHOULDERS (Fri, added 2026-12-14; isolation-first, no dips: they moved to Monday)
- {day:8,name:"Lateral Raise",sets:"3 × 15–20",rest:"2 min between sets · done first, warm-up and volume (6kg once 20 reps)",muscle:"Side delts",view:"front",equip:"dumbbell",
+ {day:8,name:"Lateral Raise",sets:"3 × 15–20",rest:"2 min between sets · done first, warm-up and volume (6kg + drop set to 4kg, from 12-15)",muscle:"Side delts",view:"front",equip:"dumbbell",
    a:{sh:6,el:8}, b:{sh:86,el:88},
    cues:["Lead with the elbows, soft bend in the arm","Raise to shoulder height — no higher","Slow down on the way back, no swinging"]},
+ {day:8,name:"Dips (clusters)",sets:"3 × 5 (each rep = 1–2 full dips)",rest:"2 min between sets · 3 min, then next exercise · main lift (moved from Day A, 12-22)",muscle:"Lower chest · triceps",view:"side",equip:"bars",twoArm:false,
+   a:{sh:184,el:184,tl:8,bob:0,hip:2,kn:2}, b:{sh:150,el:150,tl:14,bob:20,hip:2,kn:2},
+   cues:["Slight forward lean for chest emphasis","Lower until upper arms are parallel","Lock out at the top; sub close-grip push-ups if needed"]},
  {day:8,name:"DB Preacher Curl",sets:"3 × 10 each arm",rest:"2 min between sets · 3 min, then next exercise",muscle:"Biceps (short head)",view:"front",equip:"dumbbell",
    a:{sh:10,el:14}, b:{sh:14,el:164},
    cues:["One arm at a time, upper arm flat on the pad (no preacher bench: drape it over an incline bench's backrest)","Left arm first; the right matches its reps","Lower slowly to a near-straight arm, no bounce at the bottom (fallback: seated concentration curl)"]},
  {day:8,name:"Incline DB Curl",sets:"3 × 10",rest:"2 min between sets · 3 min, then next exercise",muscle:"Biceps (long head)",view:"side",equip:"dumbbell",bench:true,recline:-28,twoArm:false,search:"Incline DB Curl",
    a:{sh:6,el:6,tl:0}, b:{sh:8,el:150,tl:0},
    cues:["Left arm first: it sets the reps, the right arm matches","Let the arms hang behind you, no swinging","Optional left-arm drop set at 4kg on the last set"]},
- {day:8,name:"Overhead Triceps Extension",sets:"3 × 10",rest:"2 min between sets · 3 min, then next exercise",muscle:"Triceps (long head)",view:"side",equip:"dumbbell",twoArm:false,oneHand:true,search:"One Arm Overhead Dumbbell Triceps Extension",
-   a:{sh:165,el:20,tl:0}, b:{sh:170,el:172,tl:0},
-   cues:["Upper arm stays pointing at the ceiling","Lower behind your head for the stretch, then extend","Light weight, slow reps; ribs down"]},
  {day:8,name:"Wrist Curl",sets:"2 × 12–15",rest:"2 min between sets · then done",muscle:"Forearms · grip",view:"side",equip:"dumbbell",oneHand:true,twoArm:false,search:"Seated Dumbbell Wrist Curl",
    a:{sh:30,el:85}, b:{sh:30,el:100},
    cues:["Forearm resting on your thigh, wrist past the knee","Only the wrist moves; let it roll down, curl up","Left first, right matches"]},
 ];
 
 const DAYS = {
- 1:{title:"Push",tag:"Monday · chest · shoulders · triceps · dips"},
- 2:{title:"Pull",tag:"Thursday · back · rear delts · one curl"},
- 3:{title:"Legs (full-body)",tag:"Tuesday · laterals · preacher curl · squat · RDL · farmer's carry"},
+ 1:{title:"Push",tag:"Tuesday · chest · shoulders · triceps · dips"},
+ 2:{title:"Pull",tag:"Monday · back · rear delts · one curl"},
+ 3:{title:"Legs (full-body)",tag:"Thursday · laterals · preacher curl · squat · RDL · farmer's carry"},
 };
 const LETTER = {1:"A",2:"B",3:"C",8:"D"};
 DAYS[8]={title:"Arms & Shoulders",tag:"Friday · laterals · curls · triceps · forearms"};
-DAYS[4]={title:"Saturday volume",tag:"bench · squat · deadlift · extra, no letter",label:"Saturday"};
+DAYS[4]={title:"Saturday heavy",tag:"bench · squat · deadlift · extra, no letter",label:"Saturday"};
 DAYS[6]={title:"Home: Break 1 (hard)",tag:"both arms · left first, left +1 set · extra, no letter",label:"Home"};
 DAYS[7]={title:"Home: Break 2 (light)",tag:"small muscles, rotate · stop with 5+ reps left · not counted as hard sets",label:"Light"};
 DAYS[5]={title:"Sunday light pull (optional)",tag:"pulldown · row · curl · no bench/squat/deadlift",label:"Sunday"};
@@ -573,41 +573,41 @@ const SUFFIX = {3:"@C",4:"@Sat",5:"@Sun",6:"@Home",7:"@Light",8:"@D"};
    Keys must match the exercise `name` in EX exactly. `from` notes when the number came
    from a different variation (e.g. pre-09-28 5-day split). */
 const TO_BEAT = {
-  updated:"2026-12-14",
-  next:"C", nextDate:"Tue 12-15",  // From 12-15 the days are PINNED to weekdays (Allan, 12-14): Mon A Push · Tue C Legs (full-body) · Thu B Pull · Fri D Arms & Shoulders · Sat heavy extra; swims Wed + Sun (+ optional Sat after gym). A missed day is skipped; its main lift carries to the next time that day comes round. Earlier: Mon 12-14: Day A done after the 2-week vacation (Allan); B next, Wed 12-16. Vacation 11-28 to 12-10 (Allan, logged 12-14): Sat 11-28 extra; A 12-01, B 12-02, C 12-03, extra delts/biceps 12-04, A 12-07, C 12-09 (partial, smith machines busy), B 12-10. Smith-machine bar weight uncertain on bench/squat/RDL. Earlier: Fri 11-27: Day C done (Allan); B next (last done 11-20), Mon 11-30. Thu 11-26: swam instead of Day C (Allan); C moves to Fri 11-27, then B Mon 11-30. Wed 11-25: no gym (swim day; pool booked, home set instead); Allan moves Day C to Thu 11-26 (Allan, 11-25). Tue 11-24: Day A done (Allan); then B Fri 11-27. Earlier: Mon 11-23: no gym (home exercises); Allan moves gym to Tue 11-24 as Day A, since legs were trained heavy on Sat 11-21; then C Wed 11-25, B Fri 11-27. Earlier: Fri 11-20: Day B done (Allan). Earlier: Fri 11-20: Day B done (Allan). Earlier: Wed 11-18: Day C done (Allan). Earlier: Mon 11-16: Day A done instead of C (legs still sore from Saturday; Allan), so C moves to Wed, then B Fri. Earlier: Fri 11-13 gym skipped for a morning errand (Allan, 11-12); Day B exercises split across the weekend sessions (Sat 11-14 / Sun 11-15), weekday rotation continues with C
+  updated:"2026-12-22",
+  next:"B", nextDate:"Wed 12-23",  // Tue 12-22: Day A done (Allan). This week only Wed 12-23 is Day B Pull in place of the swim (Mon 12-21 Pull skipped); then Thu C Legs, Fri D Arms & Shoulders, Sat heavy. Earlier: Sat 12-19: heavy extra done (Allan). From Mon 12-21 the week is Mon B Pull · Tue A Push · Thu C Legs · Fri D Arms & Shoulders · Sat heavy at full weight (Allan, 12-19). Earlier: Fri 12-18: Day D done (Allan); Sat 12-19 is the heavy extra. Earlier: Thu 12-17: Day B done (Allan). Earlier: From 12-15 the days are PINNED to weekdays (Allan, 12-14): Mon A Push · Tue C Legs (full-body) · Thu B Pull · Fri D Arms & Shoulders · Sat heavy extra; swims Wed + Sun (+ optional Sat after gym). A missed day is skipped; its main lift carries to the next time that day comes round. Earlier: Mon 12-14: Day A done after the 2-week vacation (Allan); B next, Wed 12-16. Vacation 11-28 to 12-10 (Allan, logged 12-14): Sat 11-28 extra; A 12-01, B 12-02, C 12-03, extra delts/biceps 12-04, A 12-07, C 12-09 (partial, smith machines busy), B 12-10. Smith-machine bar weight uncertain on bench/squat/RDL. Earlier: Fri 11-27: Day C done (Allan); B next (last done 11-20), Mon 11-30. Thu 11-26: swam instead of Day C (Allan); C moves to Fri 11-27, then B Mon 11-30. Wed 11-25: no gym (swim day; pool booked, home set instead); Allan moves Day C to Thu 11-26 (Allan, 11-25). Tue 11-24: Day A done (Allan); then B Fri 11-27. Earlier: Mon 11-23: no gym (home exercises); Allan moves gym to Tue 11-24 as Day A, since legs were trained heavy on Sat 11-21; then C Wed 11-25, B Fri 11-27. Earlier: Fri 11-20: Day B done (Allan). Earlier: Fri 11-20: Day B done (Allan). Earlier: Wed 11-18: Day C done (Allan). Earlier: Mon 11-16: Day A done instead of C (legs still sore from Saturday; Allan), so C moves to Wed, then B Fri. Earlier: Fri 11-13 gym skipped for a morning errand (Allan, 11-12); Day B exercises split across the weekend sessions (Sat 11-14 / Sun 11-15), weekday rotation continues with C
   lifts:{
     // Day A — 11-24 Push (Tuesday, moved from Mon 11-23)
-    "Barbell Bench Press":            {last:"55kg · 5/5/5/5 (4×5 hit; morning, isolation lifts first by design; evening 12-04 was 7/6/6)", date:"12-14", beat:"55kg · 3 sets to rep max (best 7/6/6 on 12-04); graduate (+2.5kg) when one set hits 10"},
-    "Incline DB Press":               {last:"18kg/arm · 5/7/7 (12-07: 8/8/7)", date:"12-14", beat:"18kg/arm · 3×8"},
-    "Seated DB Shoulder Press":       {last:"16kg/arm · 8/7/6", date:"12-14", beat:"16kg/arm · 3×8"},
-    "Lateral Raise":                  {last:"4kg/arm · 16/14/13", date:"12-14", beat:"4kg/arm · 3×16, building to 20; then 6kg (Allan's rule 12-14)"},
+    "Barbell Bench Press":            {last:"55kg · 5/6/6/6 (up from 5/5/5/5 on 12-14; isolation lifts first by design)", date:"12-22", beat:"55kg · 3 sets to rep max: beat 6/6/6; graduate (+2.5kg) when one set hits 10"},
+    "Incline DB Press":               {last:"18kg/arm · 9/9 (after 16kg ×11 by mistake), 10kg 7/6/5 at the end", date:"12-22", beat:"18kg/arm · 10/10/9, start at 18kg, building to 3×10"},
+    "Seated DB Shoulder Press":       {last:"16kg/arm · 6/7, then 8kg 4/4", date:"12-22", beat:"16kg/arm · 7/7/7, building to 3×8"},
+    "Lateral Raise":                  {last:"6kg/arm · 11/9", date:"12-22", beat:"6kg/arm · 3 sets: beat 11/9 and add the third set, each dropping straight to 4kg until no more reps; build to 3×15 at 6kg, then add a 4th set (Allan 12-15)"},
     "Triceps Pushdown":               {last:"12.5kg · 12/12/13 (same machine, corrected form, failure on last rep: new form baseline)", date:"10-24", beat:"12.5kg · 3×13 clean, then the next pin"},
-    "Assisted Dips (or Overhead Extension)": {last:"Dips: no number yet (moved to Monday 12-14; overhead extension now lives on Day D)", date:"—", beat:"First dip session sets the baseline: 3 sets, a couple of reps short of failure"}, // NOTE 10-17: no assisted-dip machine at the Uganda gym; skipped on 10-17. Last numbers were 55kg assist · 3×6 (10-09). Use Overhead Extension here until back home.
+    "Dips (clusters)@D": {last:"no number yet (moved to Day D as its main lift, 12-22, Allan); Allan can do 1-2 full dips at a time", date:"—", beat:"First session sets the baseline: 3 × 5 clusters of 1-2 full dips; log each cluster (e.g. 2,1,2,1,1); then grow toward every cluster 2, as with pull-ups"}, // NOTE 10-17: no assisted-dip machine at the Uganda gym; skipped on 10-17. Last numbers were 55kg assist · 3×6 (10-09). Use Overhead Extension here until back home.
     // Day B — 11-20 Pull (Friday; first assisted pull-up session at the Kigali gym)
-    "Pull-up (clusters)":             {last:"Bar pull-ups 5/5/6, each a cluster of 2-3 partial or full reps", date:"12-10", beat:"3 × 5, each rep = 1-3 partial or full pull-ups, no assistance"},
-    "Lat Pulldown":                   {last:"40kg · 13/13/13 (slow negative)", date:"12-10", beat:"45kg · 3×10 (Allan's call 12-10)"},
-    "Seated Cable Row": {last:"40kg · 3×9 (struggled on the last set)", date:"11-20", beat:"40kg · 3×10"},
-    "DB Row": {last:"Double-arm 10kg · 11/10/11, left weaker (12-02: 16kg one-arm 2×10, left form poor)", date:"12-10", beat:"14kg one-arm · 3×10, left first, clean form (Allan's call 12-02)"},
-    "Face Pull (or Rear-delt Fly)":   {last:"Rear-delt fly 4kg · 8/9 (12-10: 7/7/7)", date:"12-14", beat:"4kg · 3×9, then 3×10"},
-    "Hammer Curl (or Incline DB Curl)": {last:"Incline DB curl 10kg/arm · 8/5 + extra 6kg left-arm reps (12-04: 12kg ×4, 10kg 7/7)", date:"12-10", beat:"10kg/arm · 3×8, left arm first"},
+    "Pull-up (clusters)": {last:"Clusters 3,2,3,3,3 / 3,3,3,2,3 / 3,3,3,3,3 = 14/14/15 reps", date:"12-17", beat:"3 × 5 clusters, every cluster 3 reps (15/15/15), no assistance"},
+    "Lat Pulldown": {last:"45kg · 12/11/10 (last reps of sets 2-3 partial)", date:"12-17", beat:"45kg · 3×10, every rep full range, then 3-5 partials called out (e.g. 10/10/10+4p)"},
+    "Seated Cable Row": {last:"40kg · 10/10/9", date:"12-17", beat:"40kg · 3×10"},
+    "DB Row": {last:"Double-arm 10kg · 12/12 (2 sets)", date:"12-17", beat:"Double-arm 12kg · 3×8"},
+    "Face Pull (or Rear-delt Fly)": {last:"Rear-delt fly 4kg · 10/10/10", date:"12-17", beat:"4kg · 3×11, building to 3×15"},
+    "Hammer Curl (or Incline DB Curl)": {last:"Hammer curl 16kg/arm · 9/7/9 (last reps not strict)", date:"12-17", beat:"16kg/arm · strict 9/8/9, building to 3×10"},
     // Day C — 11-18 Legs-arms-shoulders (Wednesday; lateral raise and pushdown not done, numbers from earlier)
-    "Barbell Back Squat":             {last:"50kg · 6/6 (smith, not fully deep)", date:"12-09", beat:"50kg · 3 sets to rep max, full depth; graduate (+5kg) when one set hits 10"},
-    "Romanian Deadlift":              {last:"80kg · 3×5 (smith machine)", date:"12-03", beat:"80kg · 3 sets to rep max; graduate (+5kg) when one set hits 10"},
+    "Barbell Back Squat":             {last:"50kg · 7/6/7, full depth (last rep of set 3 not deep)", date:"12-15", beat:"50kg · 3 sets to rep max, full depth: beat 7/6/7; graduate (+5kg) when one set hits 10"},
+    "Romanian Deadlift":              {last:"80kg · 7/8/8", date:"12-15", beat:"80kg · 3 sets to rep max: beat 7/8/8; graduate (+5kg) when one set hits 10"},
     "Arnold Press":                   {last:"12.5kg/arm · 3×8 (left arm slightly weaker)", date:"11-18", beat:"12.5kg/arm · 3×9"},
-    "DB Lateral Raise":               {last:"4kg/arm · 14/14/11/12", date:"12-09", beat:"4kg/arm · 4×14"},
-    "DB Preacher Curl":               {last:"10kg · 12/10/9 (left weaker)", date:"12-09", beat:"10kg · 12/11/10, building to 3×12"},
+    "DB Lateral Raise":               {last:"4kg/arm · 16/15/15", date:"12-15", beat:"6kg/arm · 3 sets to near failure, each dropping straight to 4kg until no more reps; build to 3×15 at 6kg, then add a 4th set (Allan 12-15)"},
+    "DB Preacher Curl":               {last:"10kg · 13/12/12", date:"12-15", beat:"10kg · 3×14, building to 3×15, each set dropping straight to 8kg until no more reps; at 3×15 move to 12kg (Allan 12-15)"},
     "Rope Pushdown":                  {last:"35kg · 3×10",      date:"09-21", beat:"35kg · 3×12"},
     "Farmer's Carry@C":               null, // added to Day C 12-14; no number yet
     // Day D — Arms & Shoulders (Friday, from 12-18); baselines from the vacation sessions
-    "Lateral Raise@D":                {last:"4kg/arm · 16/14/13 (Day A, 12-14)", date:"12-14", beat:"4kg/arm · 3×16, building to 20; then 6kg"},
-    "DB Preacher Curl@D":             {last:"10kg · 12/10/9 (left weaker)", date:"12-09", beat:"10kg · 12/11/10, building to 3×12"},
-    "Incline DB Curl@D":              {last:"10kg/arm · 8/5 + extra 6kg left-arm reps", date:"12-10", beat:"10kg/arm · 3×8, left arm first"},
-    "Overhead Triceps Extension@D":   {last:"8kg · 8/8 (12-09: 8/7/8, left weaker)", date:"12-14", beat:"8kg · 3×9, left arm leads"},
-    "Wrist Curl@D":                   {last:"6kg · 12/10", date:"12-14", beat:"6kg · 2×12"},
+    "Lateral Raise@D":                {last:"6kg/arm · 9/9/9", date:"12-18", beat:"6kg/arm · 3×10, each set dropping straight to 4kg until no more reps; build to 3×15 at 6kg, then add a 4th set (Allan 12-15)"},
+    "DB Preacher Curl@D":             {last:"10kg · 14/13/10, then 8kg ×10 drop", date:"12-18", beat:"10kg · 14/13/11, building to 3×15, each set dropping straight to 8kg until no more reps; at 3×15 move to 12kg (Allan 12-15)"},
+    "Incline DB Curl@D":              {last:"10kg/arm · 1×8, then 8kg ×5, left-arm extra 6kg ×4", date:"12-18", beat:"10kg/arm · 8, then a second set at 10kg; left arm first, building to 3×8"},
+    "Overhead Triceps Extension":      {last:"8kg · 10/9/9, 6kg drops 8/8/8", date:"12-18", beat:"8kg · 3×10, left arm leads, each set dropping to 6kg; build to 3×15"},
+    "Wrist Curl@D":                   {last:"8kg · 13/14 (after 6kg ×20)", date:"12-18", beat:"8kg · 2×14, building to 15s"},
     // Saturday volume (extra, added 10-28) — Sat 10-31
-    "Barbell Bench Press@Sat":        {last:"50kg · 8/6 (2 sets, vacation)", date:"11-28", beat:"50kg · 3×8"},
-    "Barbell Back Squat@Sat":         {last:"40kg · 3×7", date:"11-21", beat:"40kg · 3×8"},
-    "Conventional Deadlift@Sat":      {last:"75kg · 7/7/8 (partial form failure on the 8th rep)", date:"11-21", beat:"80kg · 3×5"},
+    "Barbell Bench Press@Sat":        {last:"55kg · 5/5/6 (spotter help on the last set)", date:"12-19", beat:"55kg · 3 sets to rep max: beat 5/5/6 with no spotter help; graduate (+2.5kg) when one set hits 10"},
+    "Barbell Back Squat@Sat":         {last:"50kg · 7/7/8", date:"12-19", beat:"50kg · 3 sets to rep max: beat 7/7/8; graduate (+5kg) when one set hits 10"},
+    "Conventional Deadlift@Sat":      {last:"Deficit deadlift 80kg · 5/6/6", date:"12-19", beat:"85kg · 3×5 (3×5 hit at 80kg)"},
     // Sunday optional light pull (extra, added 10-28) — Sun 11-08
     "Lat Pulldown@Sun":               {last:"45kg · 3×6, wide grip", date:"11-15", beat:"45kg · 3×7, building to 3×10"},
     "Seated Cable Row@Sun":           {last:"40kg · 3×8", date:"11-15", beat:"40kg · 3×9, building to 3×10"},
@@ -709,13 +709,13 @@ function buildDays(){
     host.appendChild(sec);
   }
 }
-/* Home weekly plan (work days; gym Mon C · Wed A · Fri B). Hard-set rule: no hard presses
-   the day before Day A (Tue), no hard curls the day before Day B (Thu). */
+/* Home weekly plan (work days; gym Mon B · Tue A · Thu C · Fri D · Sat heavy, from 12-21). Hard-set rule: no hard presses
+   the day before Day A (Mon), no hard curls the day before Day D (Thu). */
 const HOME_PLAN = [
-  {day:"Mon", b1:"One-arm DB Curl", b2:"Lateral Raise + Bent-over Rear-delt Fly"},
-  {day:"Tue", b1:"One-arm Overhead Triceps Extension", b2:"One-arm DB Row + Neck Isometric Holds", note:"no hard presses (Day A tomorrow)"},
+  {day:"Mon", b1:"One-arm DB Curl", b2:"Lateral Raise + Bent-over Rear-delt Fly", note:"no hard presses (Day A tomorrow)"},
+  {day:"Tue", b1:"One-arm Overhead Triceps Extension", b2:"One-arm DB Row + Neck Isometric Holds"},
   {day:"Wed", b1:"Hammer Curl", b2:"Lateral Raise + Side-lying External Rotation"},
-  {day:"Thu", b1:"One-arm DB Shoulder Press", b2:"Bent-over Rear-delt Fly + Neck Isometric Holds", note:"no hard curls (Day B tomorrow)"},
+  {day:"Thu", b1:"One-arm DB Shoulder Press", b2:"Bent-over Rear-delt Fly + Neck Isometric Holds", note:"no hard curls (Day D tomorrow)"},
   {day:"Fri", b1:"One-arm Overhead Triceps Extension", b2:"Bent-over Rear-delt Fly + Wrist Curl"},
 ];
 function homePlan(){
